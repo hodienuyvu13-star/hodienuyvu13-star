@@ -1,5 +1,4 @@
 ![Mart Water Planet Banner](mart-banner-1.svg)
-mart-banner-1.svg
 # Hi, I'm Mart 
 
 ## About Me

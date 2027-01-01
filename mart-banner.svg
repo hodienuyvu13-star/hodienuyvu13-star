@@ -213,3 +213,18 @@
     <path d="M800 245 h-65 v14 h-55 v14 h-65 v14 h-65 v14 h-55 v19 h305 Z" fill="#e879f9"/>
     <path d="M800 258 h-55 v14 h-55 v14 h-60 v14 h-65 v20 h235 Z" fill="#9333ea"/>
     <!-- Cyan & White Cloud Crest -->
+    <path d="M800 218 h-32 v12 h-36 v14 h-48 v14 h-56 v14 h-68 v12 h85 v-12 h65 v-14 h55 v-14 h35 Z" fill="#67e8f9"/>
+    <path d="M800 210 h-26 v12 h-34 v14 h-46 v14 h-52 v12 h56 v-12 h48 v-14 h36 v-12 h18 Z" fill="#ecfeff"/>
+  </g>
+
+  <!-- ARCADE HUD HEADER -->
+  <rect x="16" y="14" width="330" height="24" fill="#090d1f" fill-opacity="0.82" stroke="#38bdf8" stroke-width="2"/>
+  <text x="28" y="31" font-family="monospace" font-size="13" font-weight="bold" fill="#7dd3fc">CURSE: WATER PLANET // NULLSCAPE</text>
+
+  <rect x="548" y="14" width="236" height="24" fill="#090d1f" fill-opacity="0.82" stroke="#4ade80" stroke-width="2"/>
+  <text x="560" y="31" font-family="monospace" font-size="13" font-weight="bold" fill="#4ade80">@hodienuyvu13-star</text>
+
+  <!-- Bitcrushed CRT Overlay -->
+  <rect width="800" height="320" fill="url(#crtScan)"/>
+  <rect x="2" y="2" width="796" height="316" fill="none" stroke="#a855f7" stroke-width="4"/>
+</svg>

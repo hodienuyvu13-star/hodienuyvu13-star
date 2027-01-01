@@ -1,208 +1,164 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 340" width="800" height="340" shape-rendering="crispEdges">
+<svg xmlns="http://w3.org" viewBox="0 0 720 480" width="720" height="480">
   <defs>
-    <radialGradient id="skyRadial" cx="50%" cy="32%" r="72%">
-      <stop offset="0%" stop-color="#fef9c3"/>
-      <stop offset="24%" stop-color="#fde047" stop-opacity="0.65"/>
-      <stop offset="50%" stop-color="#164e63"/>
-      <stop offset="80%" stop-color="#0f172a"/>
-      <stop offset="100%" stop-color="#060913"/>
+    <radialGradient id="radiantSky" cx="52%" cy="32%" r="72%">
+      <stop offset="0%" stop-color="#fff"/>
+      <stop offset="22%" stop-color="#fef08a" stop-opacity="0.85"/>
+      <stop offset="52%" stop-color="#155e75"/>
+      <stop offset="82%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#050814"/>
     </radialGradient>
-    <radialGradient id="sunMartCore" cx="50%" cy="42%" r="55%">
-      <stop offset="0%" stop-color="#ffffff"/>
-      <stop offset="55%" stop-color="#fefce8"/>
-      <stop offset="82%" stop-color="#fde68a"/>
-      <stop offset="100%" stop-color="#d97706"/>
+    <radialGradient id="sunJelly" cx="50%" cy="42%" r="55%">
+      <stop offset="0%" stop-color="#fff" stop-opacity="0.88"/>
+      <stop offset="58%" stop-color="#fef9c3" stop-opacity="0.74"/>
+      <stop offset="85%" stop-color="#fde047" stop-opacity="0.70"/>
+      <stop offset="100%" stop-color="#f59e0b" stop-opacity="0.9"/>
     </radialGradient>
-    <radialGradient id="fgBlueGrad" cx="40%" cy="35%" r="65%">
-      <stop offset="0%" stop-color="#7dd3fc"/>
-      <stop offset="50%" stop-color="#0284c7"/>
-      <stop offset="100%" stop-color="#172554"/>
+    <radialGradient id="fgBlueJelly" cx="42%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#7dd3fc" stop-opacity="0.74"/>
+      <stop offset="50%" stop-color="#0284c7" stop-opacity="0.58"/>
+      <stop offset="100%" stop-color="#1e3a8a" stop-opacity="0.82"/>
     </radialGradient>
-    <radialGradient id="fgPinkGrad" cx="45%" cy="30%" r="65%">
-      <stop offset="0%" stop-color="#fbcfe8"/>
-      <stop offset="40%" stop-color="#ec4899"/>
-      <stop offset="100%" stop-color="#500724"/>
+    <radialGradient id="fgPinkJelly" cx="45%" cy="32%" r="65%">
+      <stop offset="0%" stop-color="#fbcfe8" stop-opacity="0.76"/>
+      <stop offset="45%" stop-color="#ec4899" stop-opacity="0.60"/>
+      <stop offset="100%" stop-color="#831843" stop-opacity="0.84"/>
     </radialGradient>
     <pattern id="crt32" width="4" height="4" patternUnits="userSpaceOnUse">
-      <rect width="4" height="2" fill="#000000" fill-opacity="0.18"/>
-      <rect x="0" y="0" width="2" height="2" fill="#4ade80" fill-opacity="0.03"/>
+      <rect width="4" height="2" fill="#000" fill-opacity="0.18"/>
+      <rect width="2" height="2" fill="#4ade80" fill-opacity="0.03"/>
     </pattern>
   </defs>
 
-  <rect width="800" height="340" fill="url(#skyRadial)"/>
+  <rect width="720" height="480" fill="url(#radiantSky)"/>
 
-  <!-- Radiating Light Beams -->
-  <g opacity="0.3">
-    <polygon points="400,108 0,30 0,85" fill="#fef08a"/>
-    <polygon points="400,108 800,25 800,80" fill="#fef08a"/>
-    <polygon points="400,108 110,0 190,0" fill="#bae6fd"/>
-    <polygon points="400,108 610,0 690,0" fill="#bae6fd"/>
-    <polygon points="400,108 355,340 445,340" fill="#fef9c3"/>
+  <!-- Radiating Light Beams (Shining Behind & Through Translucent Marts) -->
+  <g opacity="0.38">
+    <polygon points="375,155 0,40 0,125" fill="#fef08a"/>
+    <polygon points="375,155 720,35 720,120" fill="#fef08a"/>
+    <polygon points="375,155 85,0 185,0" fill="#bae6fd"/>
+    <polygon points="375,155 565,0 655,0" fill="#bae6fd"/>
+    <polygon points="375,155 315,480 435,480" fill="#fef9c3"/>
   </g>
 
-  <!-- Sky Sparkles -->
-  <g fill="#7dd3fc" opacity="0.75">
-    <path d="M90 36h2v8h6v2h-6v8h-2v-8h-6v-2h6z"/>
-    <path d="M705 44h2v8h6v2h-6v8h-2v-8h-6v-2h6z"/>
-    <path d="M185 110h2v6h4v2h-4v6h-2v-6h-4v-2h4z"/>
-    <path d="M625 125h2v6h4v2h-4v6h-2v-6h-4v-2h4z"/>
+  <!-- Sky Cross Sparkles -->
+  <g fill="#e0f2fe" opacity="0.85">
+    <path d="M78 36h2v10h8v2h-8v10h-2v-10h-8v-2h8z"/>
+    <path d="M645 48h2v10h8v2h-8v10h-2v-10h-8v-2h8z"/>
+    <path d="M165 135h2v8h6v2h-6v8h-2v-8h-6v-2h6z"/>
+    <path d="M585 155h2v8h6v2h-6v8h-2v-8h-6v-2h6z"/>
   </g>
 
   <!-- Midground String Bunting -->
   <g>
-    <path d="M235 168 Q400 192 565 168" fill="none" stroke="#1e293b" stroke-width="3"/>
-    <polygon points="275,174 285,176 279,186" fill="#38bdf8"/>
-    <polygon points="315,178 325,179 319,189" fill="#f472b6"/>
-    <polygon points="355,181 365,181 360,191" fill="#facc15"/>
-    <polygon points="395,182 405,182 400,192" fill="#4ade80"/>
-    <polygon points="435,181 445,181 440,191" fill="#38bdf8"/>
-    <polygon points="475,178 485,177 480,187" fill="#f472b6"/>
-    <polygon points="515,174 525,173 520,183" fill="#c084fc"/>
+    <path d="M210 245 Q375 278 540 245" fill="none" stroke="#1e293b" stroke-width="3"/>
+    <polygon points="260,253 272,255 265,268" fill="#38bdf8"/>
+    <polygon points="305,259 317,260 310,273" fill="#f472b6"/>
+    <polygon points="350,262 362,262 356,275" fill="#facc15"/>
+    <polygon points="395,262 407,262 401,275" fill="#4ade80"/>
+    <polygon points="440,259 452,258 446,271" fill="#38bdf8"/>
+    <polygon points="485,253 497,252 491,265" fill="#c084fc"/>
   </g>
 
-  <!-- RADIANT DIVINE MART (Center-Top) -->
+  <!-- Radiant Divine Jelly Mart -->
   <g>
-    <animateTransform attributeName="transform" type="translate" values="0,0; 0,-4; 0,0" dur="4.4s" repeatCount="indefinite"/>
-    <!-- Left & Right Multi-Branched Antlers -->
-    <g fill="#291d18" stroke="#78350f" stroke-width="1">
-      <polygon points="354,64 328,48 304,22 276,12 280,8 310,16 334,42 360,58"/>
-      <polygon points="334,46 314,54 294,50 296,46 314,48 330,42"/>
-      <polygon points="314,32 308,16 314,14 320,30"/>
-      <polygon points="346,56 340,34 346,32 352,54"/>
-      <polygon points="446,64 472,48 496,22 524,12 520,8 490,16 466,42 440,58"/>
-      <polygon points="466,46 486,54 506,50 504,46 486,48 470,42"/>
-      <polygon points="486,32 492,16 486,14 480,30"/>
-      <polygon points="454,56 460,34 454,32 448,54"/>
+    <animateTransform attributeName="transform" type="translate" values="0,0; 0,-5; 0,0" dur="4.4s" repeatCount="indefinite"/>
+    <g fill="none" stroke="#291d18" stroke-width="8" stroke-linecap="round">
+      <path d="M312,92 Q255,68 205,22 L158,12 M242,52 L202,68 L175,62 M218,34 L208,10 M282,78 L272,42"/>
+      <path d="M438,92 Q495,68 545,22 L592,12 M508,52 L548,68 L575,62 M532,34 L542,10 M468,78 L478,42"/>
     </g>
-
-    <!-- Hat & Top Cross Star -->
-    <rect x="372" y="48" width="56" height="10" fill="#92400e"/>
-    <rect x="376" y="44" width="48" height="6" fill="#d97706"/>
-    <rect x="364" y="56" width="72" height="6" fill="#451a03"/>
-    <rect x="370" y="54" width="60" height="2" fill="#fef08a"/>
-    <g transform="translate(400, 22)">
-      <polygon points="0,-20 2,-2 20,0 2,2 0,20 -2,2 -20,0 -2,-2" fill="#fef9c3"/>
-      <rect x="-2" y="-16" width="4" height="32" fill="#ffffff"/>
-      <rect x="-12" y="-2" width="24" height="4" fill="#ffffff"/>
+    <g fill="none" stroke="#b45309" stroke-width="3" stroke-linecap="round">
+      <path d="M312,92 Q255,68 205,22 L158,12 M242,52 L202,68 L175,62"/>
+      <path d="M438,92 Q495,68 545,22 L592,12 M508,52 L548,68 L575,62"/>
     </g>
-
-    <!-- 32-Bit Stepped Radiant Body -->
-    <rect x="364" y="60" width="72" height="96" fill="#3b1d14"/>
-    <rect x="354" y="68" width="92" height="80" fill="#3b1d14"/>
-    <rect x="348" y="80" width="104" height="56" fill="#3b1d14"/>
-    <rect x="368" y="64" width="64" height="88" fill="#f59e0b"/>
-    <rect x="358" y="72" width="84" height="72" fill="#fbbf24"/>
-    <rect x="352" y="84" width="96" height="48" fill="#fde047"/>
-    <rect x="366" y="68" width="68" height="78" fill="url(#sunMartCore)"/>
-    <rect x="358" y="78" width="84" height="58" fill="url(#sunMartCore)"/>
-
-    <!-- Sketchy Hatching & Happy Face -->
-    <g fill="#451a03">
-      <rect x="354" y="122" width="6" height="2"/>
-      <rect x="356" y="126" width="6" height="2"/>
-      <rect x="358" y="130" width="6" height="2"/>
+    <rect x="336" y="64" width="78" height="18" rx="6" fill="#92400e" stroke="#291d18" stroke-width="3"/>
+    <rect x="322" y="78" width="106" height="8" rx="4" fill="#451a03"/>
+    <rect x="334" y="75" width="82" height="3" fill="#fef08a"/>
+    <g transform="translate(382, 30)">
+      <polygon points="0,-26 3,-3 26,0 3,3 0,26 -3,3 -26,0 -3,-3" fill="#fef9c3"/>
+      <rect x="-2" y="-22" width="4" height="44" fill="#fff"/>
+      <rect x="-16" y="-2" width="32" height="4" fill="#fff"/>
     </g>
-    <path d="M372 86 h4 v-2 h8 v2 h4 v4 h-4 v-2 h-8 v2 h-4 z" fill="#291d18"/>
-    <path d="M412 86 h4 v-2 h8 v2 h4 v4 h-4 v-2 h-8 v2 h-4 z" fill="#291d18"/>
-    <polygon points="390,96 410,96 406,124 394,124" fill="#291d18"/>
-    <polygon points="392,98 408,98 404,120 396,120" fill="#fef9c3"/>
+    <ellipse cx="375" cy="155" rx="96" ry="102" fill="url(#sunJelly)" stroke="#451a03" stroke-width="5"/>
+    <ellipse cx="375" cy="155" rx="88" ry="94" fill="none" stroke="#fde047" stroke-width="3" opacity="0.85"/>
+    <g stroke="#451a03" stroke-width="2.5">
+      <line x1="282" y1="175" x2="294" y2="178"/><line x1="285" y1="184" x2="297" y2="187"/>
+      <line x1="289" y1="193" x2="301" y2="196"/><line x1="294" y1="202" x2="306" y2="205"/>
+    </g>
+    <path d="M328,118 Q340,104 352,118 M398,118 Q410,104 422,118" fill="none" stroke="#291d18" stroke-width="6" stroke-linecap="round"/>
+    <path d="M360,130 L390,130 L384,174 Q375,180 366,174 Z" fill="#fef9c3" stroke="#291d18" stroke-width="3"/>
   </g>
 
-  <!-- Orbiting Mini-Marts -->
-  <g transform="translate(275, 92)">
-    <rect x="2" y="-4" width="10" height="4" fill="#92400e"/>
-    <rect x="0" y="0" width="14" height="12" fill="#fb923c"/>
-    <rect x="2" y="2" width="10" height="8" fill="#fef08a"/>
-    <rect x="3" y="4" width="2" height="2" fill="#291d18"/>
-    <rect x="9" y="4" width="2" height="2" fill="#291d18"/>
+  <!-- Orbiting Mini Jelly Marts -->
+  <g transform="translate(215, 132)">
+    <ellipse cx="12" cy="10" rx="13" ry="11" fill="#fb923c" fill-opacity="0.75" stroke="#451a03" stroke-width="2"/>
+    <rect x="5" y="-4" width="14" height="5" fill="#92400e"/>
+    <circle cx="8" cy="9" r="1.5" fill="#291d18"/><circle cx="16" cy="9" r="1.5" fill="#291d18"/>
   </g>
-  <g transform="translate(515, 98)">
-    <rect x="2" y="-4" width="10" height="4" fill="#92400e"/>
-    <rect x="0" y="0" width="14" height="12" fill="#fb923c"/>
-    <rect x="2" y="2" width="10" height="8" fill="#fef08a"/>
-    <rect x="3" y="4" width="2" height="2" fill="#291d18"/>
-    <rect x="9" y="4" width="2" height="2" fill="#291d18"/>
+  <g transform="translate(515, 142)">
+    <ellipse cx="12" cy="10" rx="13" ry="11" fill="#fb923c" fill-opacity="0.75" stroke="#451a03" stroke-width="2"/>
+    <rect x="5" y="-4" width="14" height="5" fill="#92400e"/>
+    <circle cx="8" cy="9" r="1.5" fill="#291d18"/><circle cx="16" cy="9" r="1.5" fill="#291d18"/>
   </g>
-  <g transform="translate(332, 162)">
-    <rect x="2" y="-4" width="10" height="4" fill="#92400e"/>
-    <rect x="0" y="0" width="14" height="12" fill="#fbbf24"/>
-    <rect x="2" y="2" width="10" height="8" fill="#ffffff"/>
-    <rect x="3" y="4" width="2" height="2" fill="#291d18"/>
-    <rect x="9" y="4" width="2" height="2" fill="#291d18"/>
+  <g transform="translate(285, 232)">
+    <ellipse cx="12" cy="10" rx="13" ry="11" fill="#fde047" fill-opacity="0.8" stroke="#451a03" stroke-width="2"/>
+    <rect x="5" y="-4" width="14" height="5" fill="#92400e"/>
+    <circle cx="8" cy="9" r="1.5" fill="#291d18"/><circle cx="16" cy="9" r="1.5" fill="#291d18"/>
   </g>
 
-  <!-- Steam Clouds -->
-  <g fill="#f8fafc" opacity="0.9">
-    <rect x="330" y="138" width="26" height="14"/>
-    <rect x="442" y="136" width="28" height="14"/>
-    <rect x="415" y="195" width="34" height="12"/>
-  </g>
-
-  <!-- Foreground Left: Blue Mart + Chimney Pipe -->
+  <!-- Foreground Left: Blue Jelly Mart + Chimney -->
   <g>
-    <animateTransform attributeName="transform" type="translate" values="0,0; 0,-3; 0,0" dur="3.8s" repeatCount="indefinite"/>
-    <rect x="262" y="176" width="4" height="14" fill="#0f172a"/>
-    <rect x="304" y="180" width="4" height="14" fill="#0f172a"/>
-    <rect x="268" y="180" width="34" height="10" fill="#1e293b"/>
-    <rect x="264" y="188" width="42" height="4" fill="#94a3b8"/>
-    <rect x="256" y="192" width="58" height="62" fill="#0f172a"/>
-    <rect x="250" y="200" width="70" height="46" fill="#0f172a"/>
-    <rect x="258" y="194" width="54" height="58" fill="url(#fgBlueGrad)"/>
-    <rect x="252" y="202" width="66" height="42" fill="url(#fgBlueGrad)"/>
-    <rect x="262" y="198" width="14" height="8" fill="#bae6fd"/>
-    <rect x="296" y="210" width="8" height="4" fill="#ffffff"/>
-    <rect x="310" y="212" width="6" height="4" fill="#ffffff"/>
-    <rect x="300" y="220" width="10" height="8" fill="#f472b6"/>
-    <!-- Chimney Pipe Beneath Blue Mart -->
-    <rect x="242" y="264" width="52" height="8" fill="#334155"/>
-    <rect x="246" y="272" width="44" height="68" fill="#1e293b"/>
-    <rect x="250" y="256" width="6" height="8" fill="#fb923c"/>
-    <rect x="264" y="256" width="6" height="8" fill="#facc15"/>
-    <rect x="278" y="256" width="6" height="8" fill="#fb923c"/>
+    <animateTransform attributeName="transform" type="translate" values="0,0; 0,-4; 0,0" dur="3.8s" repeatCount="indefinite"/>
+    <path d="M225,252 L218,234 M278,256 L286,238" stroke="#0f172a" stroke-width="5" stroke-linecap="round"/>
+    <rect x="230" y="242" width="44" height="14" rx="4" transform="rotate(10 252 249)" fill="#1e293b"/>
+    <rect x="222" y="254" width="60" height="5" rx="2" transform="rotate(10 252 256)" fill="#94a3b8"/>
+    <ellipse cx="255" cy="318" rx="66" ry="70" fill="url(#fgBlueJelly)" stroke="#38bdf8" stroke-width="3"/>
+    <ellipse cx="232" cy="285" rx="12" ry="7" transform="rotate(-25 232 285)" fill="#bae6fd" opacity="0.85"/>
+    <ellipse cx="272" cy="304" rx="7" ry="4" transform="rotate(-15 272 304)" fill="#fff"/>
+    <ellipse cx="302" cy="298" rx="6" ry="4" transform="rotate(-15 302 298)" fill="#fff"/>
+    <ellipse cx="290" cy="316" rx="7" ry="8" fill="#f472b6" stroke="#1e1b4b" stroke-width="1.5"/>
+    <rect x="200" y="395" width="76" height="14" rx="4" fill="#334155" stroke="#0f172a" stroke-width="2"/>
+    <rect x="208" y="409" width="60" height="71" fill="#1e293b" stroke="#0f172a" stroke-width="2"/>
+    <rect x="214" y="388" width="8" height="7" fill="#fbbf24"/>
+    <rect x="234" y="388" width="8" height="7" fill="#fb923c"/>
+    <rect x="254" y="388" width="8" height="7" fill="#fbbf24"/>
   </g>
 
-  <!-- Foreground Right: Magenta Mart Looking Up -->
+  <!-- Foreground Right: Magenta Jelly Mart Looking Up -->
   <g>
-    <animateTransform attributeName="transform" type="translate" values="0,0; 0,-4; 0,0" dur="4.1s" repeatCount="indefinite"/>
-    <rect x="412" y="226" width="4" height="14" fill="#1e1b4b"/>
-    <rect x="466" y="224" width="4" height="14" fill="#1e1b4b"/>
-    <rect x="420" y="228" width="42" height="10" fill="#0f172a"/>
-    <rect x="414" y="236" width="54" height="4" fill="#94a3b8"/>
-    <rect x="402" y="240" width="78" height="84" fill="#3b0764"/>
-    <rect x="394" y="250" width="94" height="64" fill="#3b0764"/>
-    <rect x="404" y="242" width="74" height="80" fill="url(#fgPinkGrad)"/>
-    <rect x="396" y="252" width="90" height="60" fill="url(#fgPinkGrad)"/>
-    <rect x="414" y="246" width="38" height="8" fill="#fbcfe8"/>
-    <rect x="416" y="276" width="12" height="6" fill="#ffffff"/>
-    <rect x="452" y="272" width="12" height="6" fill="#ffffff"/>
-    <rect x="434" y="286" width="16" height="10" fill="#fb923c"/>
-    <rect x="436" y="294" width="12" height="4" fill="#fef08a"/>
+    <animateTransform attributeName="transform" type="translate" values="0,0; 0,-5; 0,0" dur="4.1s" repeatCount="indefinite"/>
+    <path d="M388,314 L382,294 M458,312 L466,292" stroke="#1e1b4b" stroke-width="5" stroke-linecap="round"/>
+    <rect x="394" y="302" width="58" height="16" rx="5" transform="rotate(-6 423 310)" fill="#0f172a"/>
+    <rect x="384" y="316" width="78" height="6" rx="3" transform="rotate(-6 423 319)" fill="#cbd5e1"/>
+    <ellipse cx="430" cy="395" rx="82" ry="86" fill="url(#fgPinkJelly)" stroke="#f472b6" stroke-width="3.5"/>
+    <path d="M372,334 Q430,308 488,334" fill="none" stroke="#fde68a" stroke-width="5" opacity="0.8"/>
+    <ellipse cx="404" cy="382" rx="10" ry="6" transform="rotate(-18 404 382)" fill="#fff"/>
+    <ellipse cx="452" cy="372" rx="10" ry="6" transform="rotate(-18 452 372)" fill="#fff"/>
+    <path d="M418,398 L446,390 Q446,414 434,416 Q422,418 418,398 Z" fill="#fb923c" stroke="#451a03" stroke-width="2"/>
   </g>
 
-  <!-- Angled Foreground Buildings -->
-  <g>
-    <polygon points="0,125 235,205 220,340 0,340" fill="#090d1f"/>
-    <polygon points="0,125 235,205 232,213 0,133" fill="#cbd5e1"/>
-    <polygon points="18,175 185,232 175,340 10,340" fill="#0f172a" stroke="#38bdf8" stroke-width="2"/>
-    <rect x="42" y="278" width="6" height="10" fill="#fde047"/>
-    <rect x="54" y="282" width="6" height="10" fill="#fde047"/>
-    <rect x="128" y="302" width="6" height="10" fill="#fb923c"/>
+  <!-- Steep Perspective Buildings -->
+  <polygon points="0,175 235,280 215,480 0,480" fill="#09111e"/>
+  <polygon points="0,175 235,280 231,292 0,188" fill="#cbd5e1"/>
+  <polygon points="16,245 182,318 170,480 8,480" fill="#0f1c2e" stroke="#38bdf8" stroke-width="2"/>
+  <g fill="#fbbf24">
+    <rect x="42" y="395" width="7" height="12"/><rect x="56" y="400" width="7" height="12"/>
+    <rect x="42" y="414" width="7" height="12"/><rect x="56" y="419" width="7" height="12"/>
   </g>
-  <g>
-    <polygon points="800,145 550,215 565,340 800,340" fill="#090d1f"/>
-    <polygon points="800,145 550,215 553,223 800,153" fill="#fde68a"/>
-    <polygon points="782,192 585,248 595,340 790,340" fill="#1e1b4b" stroke="#f472b6" stroke-width="2"/>
-    <rect x="645" y="286" width="6" height="10" fill="#fde047"/>
-    <rect x="658" y="282" width="6" height="10" fill="#fde047"/>
-    <rect x="720" y="264" width="6" height="10" fill="#fb923c"/>
+
+  <polygon points="720,195 495,285 515,480 720,480" fill="#130d1d"/>
+  <polygon points="720,195 495,285 499,297 720,208" fill="#fde68a"/>
+  <polygon points="704,262 535,330 548,480 712,480" fill="#1e162b" stroke="#f472b6" stroke-width="2"/>
+  <g fill="#f59e0b">
+    <rect x="612" y="392" width="7" height="12"/><rect x="626" y="388" width="7" height="12"/>
+    <rect x="612" y="410" width="7" height="12"/><rect x="626" y="406" width="7" height="12"/>
   </g>
 
   <!-- Arcade HUD & CRT Scanlines -->
   <rect x="14" y="12" width="295" height="20" fill="#090d1f" fill-opacity="0.82" stroke="#fde047" stroke-width="2"/>
   <text x="22" y="26" font-family="monospace" font-size="11" font-weight="bold" fill="#fef08a">BLESSING: RADIANT MART // NULLSCAPE</text>
-  <rect x="596" y="12" width="190" height="20" fill="#090d1f" fill-opacity="0.82" stroke="#4ade80" stroke-width="2"/>
-  <text x="606" y="26" font-family="monospace" font-size="11" font-weight="bold" fill="#4ade80">@hodienuyvu13-star</text>
+  <rect x="516" y="12" width="190" height="20" fill="#090d1f" fill-opacity="0.82" stroke="#4ade80" stroke-width="2"/>
+  <text x="526" y="26" font-family="monospace" font-size="11" font-weight="bold" fill="#4ade80">@hodienuyvu13-star</text>
 
-  <rect width="800" height="340" fill="url(#crt32)"/>
-  <rect x="2" y="2" width="796" height="336" fill="none" stroke="#fde047" stroke-width="4"/>
+  <rect width="720" height="480" fill="url(#crt32)"/>
+  <rect x="2" y="2" width="716" height="476" fill="none" stroke="#fde047" stroke-width="4"/>
 </svg>

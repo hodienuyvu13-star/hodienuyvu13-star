@@ -1,0 +1,303 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 336" width="100%" height="100%" preserveAspectRatio="xMidYMid slice" style="display:block;background:#020416;">
+  <defs>
+    <!-- Deep midnight space background gradient -->
+    <radialGradient id="spaceBg" cx="50%" cy="62%" r="72%">
+      <stop offset="0%" stop-color="#111f5e"/>
+      <stop offset="55%" stop-color="#060c2d"/>
+      <stop offset="100%" stop-color="#020416"/>
+    </radialGradient>
+
+    <!-- Blue Mart body gradient (semi-transparent glowing water shell) -->
+    <radialGradient id="blueBody" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#38b6ff" stop-opacity="0.78"/>
+      <stop offset="48%" stop-color="#0a38e8" stop-opacity="0.62"/>
+      <stop offset="82%" stop-color="#0422b8" stop-opacity="0.74"/>
+      <stop offset="100%" stop-color="#00e5ff" stop-opacity="0.9"/>
+    </radialGradient>
+
+    <!-- Red mini-Mart gradient -->
+    <radialGradient id="redMiniBody" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#ff4fa8" stop-opacity="0.92"/>
+      <stop offset="55%" stop-color="#c40c6f" stop-opacity="0.82"/>
+      <stop offset="100%" stop-color="#ff85c8" stop-opacity="0.95"/>
+    </radialGradient>
+
+    <!-- Bitcrushed water-caustic texture pattern for Mart -->
+    <pattern id="bitcrushTex" width="12" height="12" patternUnits="userSpaceOnUse">
+      <rect x="0" y="0" width="4" height="4" fill="#5ce1e6" fill-opacity="0.16"/>
+      <rect x="4" y="4" width="4" height="4" fill="#081c7a" fill-opacity="0.28"/>
+      <rect x="8" y="0" width="4" height="4" fill="#b8f7ff" fill-opacity="0.14"/>
+      <rect x="0" y="8" width="4" height="4" fill="#1d4ed8" fill-opacity="0.24"/>
+      <rect x="8" y="8" width="4" height="4" fill="#5ce1e6" fill-opacity="0.18"/>
+      <rect x="4" y="0" width="2" height="2" fill="#e8ffff" fill-opacity="0.22"/>
+    </pattern>
+
+    <!-- Subtle SVG pixelate/bitcrush filter for Mart texture -->
+    <filter id="bitcrush" x="-15%" y="-15%" width="130%" height="130%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.16" numOctaves="2" seed="7" result="noise"/>
+      <feDisplacementMap in="SourceGraphic" in2="noise" scale="5" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
+
+    <!-- Blue Mart outer glow -->
+    <radialGradient id="blueGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="58%" stop-color="#00b4ff" stop-opacity="0.38"/>
+      <stop offset="100%" stop-color="#0044ff" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Central star aura -->
+    <radialGradient id="starAura" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#b4f5ff" stop-opacity="0.8"/>
+      <stop offset="35%" stop-color="#3898ff" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#0a1450" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Astronaut halo -->
+    <radialGradient id="astroHalo" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#5ce1e6" stop-opacity="0.45"/>
+      <stop offset="65%" stop-color="#1878ff" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#0a28a0" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Subtle visor gradient -->
+    <linearGradient id="visorGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#5ce1e6" stop-opacity="0.45"/>
+      <stop offset="55%" stop-color="#1246aa" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#f04b9f" stop-opacity="0.32"/>
+    </linearGradient>
+
+    <!-- Crisp 32-bit CRT scanline pattern -->
+    <pattern id="scanlines" width="4" height="3" patternUnits="userSpaceOnUse">
+      <rect width="4" height="1" fill="#000000" fill-opacity="0.16"/>
+    </pattern>
+
+    <!-- Elliptical orbit path centered on the Blue Mart (240, 174) -->
+    <path id="orbitPath" d="M 94,174 A 146,84 -12 1,1 386,174 A 146,84 -12 1,1 94,174 Z" fill="none"/>
+    <!-- Inner & outer mini-Mart orbit paths -->
+    <path id="miniOrbitInner" d="M 122,174 A 118,62 18 1,0 358,174 A 118,62 18 1,0 122,174 Z" fill="none"/>
+    <path id="miniOrbitOuter" d="M 80,174 A 160,92 -22 1,1 400,174 A 160,92 -22 1,1 80,174 Z" fill="none"/>
+  </defs>
+
+  <!-- 1. Space Background -->
+  <rect width="480" height="336" fill="url(#spaceBg)"/>
+
+  <!-- 2. Concentric Cosmic Arcs -->
+  <g fill="none" stroke-linecap="round">
+    <path d="M 188,42 A 76,76 0 0,1 312,118" stroke="rgba(18,62,195,0.45)" stroke-width="3"/>
+    <path d="M 140,124 A 118,118 0 0,1 285,36" stroke="rgba(22,82,225,0.36)" stroke-width="4.5"/>
+    <path d="M 92,158 A 156,156 0 0,1 368,86" stroke="rgba(14,52,175,0.28)" stroke-width="6"/>
+    <path d="M 0,14 Q 58,82 22,168" stroke="rgba(15,58,192,0.36)" stroke-width="6"/>
+    <path d="M 424,0 Q 466,86 408,190" stroke="rgba(18,68,200,0.34)" stroke-width="5"/>
+    <path d="M 48,336 C 142,292 252,324 358,256" stroke="rgba(14,72,215,0.44)" stroke-width="8"/>
+    <path d="M 142,336 C 218,274 300,292 388,218" stroke="rgba(28,118,255,0.38)" stroke-width="5"/>
+  </g>
+
+  <!-- Subtle visible dashed orbit ring around Blue Mart -->
+  <ellipse cx="240" cy="174" rx="146" ry="84" transform="rotate(-12 240 174)"
+           fill="none" stroke="#5ce1e6" stroke-opacity="0.22" stroke-width="1.5" stroke-dasharray="6 8"/>
+  <!-- 6. Stationed Blue Mart (Larger, Semi-Transparent & Bitcrushed) -->
+  <g transform="translate(240, 174)">
+    <g>
+      <animateTransform attributeName="transform" type="scale"
+                        values="1,1; 1.03,0.97; 0.985,1.015; 1,1"
+                        dur="3.6s" repeatCount="indefinite"/>
+      <!-- Outer cyan aura -->
+      <circle r="112" fill="url(#blueGlow)"/>
+
+      <!-- Semi-transparent outer water shell with bitcrushed caustic texture -->
+      <g filter="url(#bitcrush)">
+        <ellipse cx="0" cy="0" rx="94" ry="88" transform="rotate(-14)" fill="url(#blueBody)"/>
+        <ellipse cx="0" cy="0" rx="91" ry="85" transform="rotate(-14)" fill="url(#bitcrushTex)" opacity="0.88"/>
+      </g>
+
+      <!-- Semi-transparent deep inner core shading -->
+      <ellipse cx="-8" cy="6" rx="50" ry="39" transform="rotate(-24)" fill="rgba(4,10,68,0.52)"/>
+
+      <!-- Floating internal water bubbles / pixel speckles for depth -->
+      <g fill="#b8f7ff">
+        <rect x="-46" y="-10" width="5" height="5" opacity="0.45"/>
+        <rect x="28" y="-34" width="6" height="6" opacity="0.38"/>
+        <rect x="44" y="18" width="4" height="4" opacity="0.5"/>
+        <rect x="-24" y="46" width="5" height="5" opacity="0.42"/>
+        <rect x="12" y="-56" width="4" height="4" opacity="0.4"/>
+        <rect x="-58" y="20" width="4" height="4" opacity="0.36"/>
+      </g>
+
+      <!-- Crisp bitcrushed cyan rim segments -->
+      <path d="M -64,58 A 91,85 -14 0,0 87,-16" fill="none" stroke="#22e3ff" stroke-width="4" stroke-linecap="round" stroke-dasharray="14 4 6 3"/>
+      <path d="M -78,-22 A 91,85 -14 0,1 32,-78" fill="none" stroke="#8ff3ff" stroke-width="2.5" stroke-opacity="0.7" stroke-dasharray="8 6"/>
+
+      <!-- Specular highlight blobs -->
+      <ellipse cx="-42" cy="-40" rx="23" ry="11" transform="rotate(-36 -42 -40)" fill="rgba(120,220,255,0.62)"/>
+      <!-- Crown / Hat & Longer Multi-Branched Deer Antlers -->
+      <g transform="translate(-54, -62) rotate(-38)">
+        <g fill="none" stroke="#1650b8" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round">
+          <!-- Left antler with multiple branches -->
+          <path d="M -20,-4 L -32,-26 L -40,-44 M -26,-16 L -14,-28 M -32,-26 L -22,-38 M -36,-35 L -46,-38"/>
+          <!-- Right antler with multiple branches -->
+          <path d="M 20,-4 L 32,-26 L 40,-44 M 26,-16 L 14,-28 M 32,-26 L 22,-38 M 36,-35 L 46,-38"/>
+        </g>
+        <rect x="-27" y="-13" width="54" height="17" rx="5" fill="#04165c" fill-opacity="0.9"/>
+        <rect x="-29" y="-2" width="58" height="8" rx="3" fill="#b8f7ff"/>
+        <rect x="-22" y="0" width="44" height="2" fill="#ffffff"/>
+      </g>
+
+      <!-- Happy Face (Centered & Slightly Larger, crisp glowing pixel look) -->
+      <g transform="rotate(-14)">
+        <!-- Left & Right Eyes -->
+        <ellipse cx="-26" cy="24" rx="9" ry="5" transform="rotate(-10 -26 24)" fill="#ffffff"/>
+        <ellipse cx="26" cy="22" rx="9" ry="5" transform="rotate(10 26 22)" fill="#ffffff"/>
+        <!-- Soft pixel blush -->
+        <rect x="-40" y="31" width="7" height="2.5" fill="#b8f7ff" fill-opacity="0.7"/>
+        <rect x="33" y="29" width="7" height="2.5" fill="#b8f7ff" fill-opacity="0.7"/>
+        <!-- Open pink triangular mouth -->
+        <polygon points="-9,30 9,30 0,48" fill="#ff4fa3"/>
+        <polygon points="-4.5,32 4.5,32 0,41" fill="#ff9fd0"/>
+      </g>
+    </g>
+  </g>
+
+  <!-- 6b. Smaller Red & Blue Mini-Marts Orbiting the Big Mart (with Hats & Branched Antlers) -->
+  <g>
+    <!-- Red Mini-Mart #1 -->
+    <g>
+      <animateMotion dur="6.5s" repeatCount="indefinite" rotate="0">
+        <mpath href="#miniOrbitInner"/>
+      </animateMotion>
+      <circle r="18" fill="url(#redMiniBody)" stroke="#ff85c8" stroke-width="1.5"/>
+      <!-- Mini Hat & Branched Antlers -->
+      <g transform="translate(8, -14) rotate(26) scale(0.36)">
+        <g fill="none" stroke="#9b1768" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M -18,-4 L -28,-24 L -34,-38 M -23,-14 L -12,-24 M -28,-24 L -19,-33"/>
+          <path d="M 18,-4 L 28,-24 L 34,-38 M 23,-14 L 12,-24 M 28,-24 L 19,-33"/>
+        </g>
+        <rect x="-24" y="-12" width="48" height="16" rx="5" fill="#3a0433"/>
+        <rect x="-26" y="-2" width="52" height="7" rx="3" fill="#9df4ff"/>
+        <rect x="-18" y="0" width="36" height="2" fill="#ffffff"/>
+      </g>
+      <ellipse cx="-5" cy="-6" rx="4.5" ry="2.2" transform="rotate(-30 -5 -6)" fill="#ffd6ec" opacity="0.8"/>
+      <ellipse cx="-5" cy="2" rx="2.2" ry="1.3" fill="#ffffff"/>
+      <ellipse cx="5" cy="2" rx="2.2" ry="1.3" fill="#ffffff"/>
+      <polygon points="-2.5,5 2.5,5 0,9" fill="#ff8547"/>
+    </g>
+
+    <!-- Blue Mini-Mart #1 -->
+    <g>
+      <animateMotion dur="9s" begin="-3s" repeatCount="indefinite" rotate="0">
+        <mpath href="#miniOrbitOuter"/>
+      </animateMotion>
+      <circle r="15" fill="url(#blueBody)" stroke="#5ce1e6" stroke-width="1.5"/>
+      <!-- Mini Hat & Branched Antlers -->
+      <g transform="translate(-7, -12) rotate(-26) scale(0.30)">
+        <g fill="none" stroke="#1650b8" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M -18,-4 L -28,-24 L -34,-38 M -23,-14 L -12,-24 M -28,-24 L -19,-33"/>
+          <path d="M 18,-4 L 28,-24 L 34,-38 M 23,-14 L 12,-24 M 28,-24 L 19,-33"/>
+        </g>
+        <rect x="-24" y="-12" width="48" height="16" rx="5" fill="#04165c"/>
+        <rect x="-26" y="-2" width="52" height="7" rx="3" fill="#b8f7ff"/>
+        <rect x="-18" y="0" width="36" height="2" fill="#ffffff"/>
+      </g>
+      <ellipse cx="-4" cy="-5" rx="3.8" ry="1.8" transform="rotate(-32 -4 -5)" fill="#e8ffff" opacity="0.75"/>
+      <ellipse cx="-4.2" cy="1.8" rx="1.8" ry="1.1" fill="#ffffff"/>
+      <ellipse cx="4.2" cy="1.8" rx="1.8" ry="1.1" fill="#ffffff"/>
+      <polygon points="-2,4.5 2,4.5 0,8" fill="#ff4fa3"/>
+    </g>
+
+    <!-- Red Mini-Mart #2 (smaller, opposite side) -->
+    <g>
+      <animateMotion dur="11.5s" begin="-6s" repeatCount="indefinite" rotate="0">
+        <mpath href="#miniOrbitOuter"/>
+      </animateMotion>
+      <circle r="11.5" fill="url(#redMiniBody)" stroke="#ff85c8" stroke-width="1.2"/>
+      <!-- Mini Hat & Branched Antlers -->
+      <g transform="translate(5, -9) rotate(28) scale(0.24)">
+        <g fill="none" stroke="#9b1768" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M -18,-4 L -28,-24 L -34,-38 M -23,-14 L -12,-24"/>
+          <path d="M 18,-4 L 28,-24 L 34,-38 M 23,-14 L 12,-24"/>
+        </g>
+        <rect x="-24" y="-12" width="48" height="16" rx="5" fill="#3a0433"/>
+        <rect x="-26" y="-2" width="52" height="7" rx="3" fill="#9df4ff"/>
+      </g>
+      <ellipse cx="-3" cy="1.2" rx="1.5" ry="0.9" fill="#ffffff"/>
+      <ellipse cx="3" cy="1.2" rx="1.5" ry="0.9" fill="#ffffff"/>
+      <polygon points="-1.6,3.2 1.6,3.2 0,6" fill="#ff8547"/>
+    </g>
+
+    <!-- Blue Mini-Mart #2 (tiny, fast inner orbit) -->
+    <g>
+      <animateMotion dur="7.5s" begin="-3.2s" repeatCount="indefinite" rotate="0">
+        <mpath href="#miniOrbitInner"/>
+      </animateMotion>
+      <circle r="10.5" fill="url(#blueBody)" stroke="#8ff3ff" stroke-width="1.2"/>
+      <!-- Mini Hat & Branched Antlers -->
+      <g transform="translate(-5, -8) rotate(-28) scale(0.22)">
+        <g fill="none" stroke="#1650b8" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M -18,-4 L -28,-24 L -34,-38 M -23,-14 L -12,-24"/>
+          <path d="M 18,-4 L 28,-24 L 34,-38 M 23,-14 L 12,-24"/>
+        </g>
+        <rect x="-24" y="-12" width="48" height="16" rx="5" fill="#04165c"/>
+        <rect x="-26" y="-2" width="52" height="7" rx="3" fill="#b8f7ff"/>
+      </g>
+      <ellipse cx="-2.8" cy="1" rx="1.4" ry="0.8" fill="#ffffff"/>
+      <ellipse cx="2.8" cy="1" rx="1.4" ry="0.8" fill="#ffffff"/>
+      <polygon points="-1.4,3 1.4,3 0,5.6" fill="#ff4fa3"/>
+    </g>
+  </g>
+
+  <!-- 7. Front-Facing Astronaut Robloxian Orbiting Blue Mart (20% slower: 10s, gently nudged by mini-Marts) -->
+  <g>
+    <animateMotion dur="10s" repeatCount="indefinite" rotate="0">
+      <mpath href="#orbitPath"/>
+    </animateMotion>
+
+    <!-- Gentle bob/tilt + subtle outward nudge as if bumped by mini-Marts -->
+    <g>
+      <animateTransform attributeName="transform" type="translate"
+                        values="0,0; 6,-8; 0,0; -8,6; 0,0" dur="3.3s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="rotate" additive="sum"
+                        values="-10; 12; -10" dur="2.6s" repeatCount="indefinite"/>
+
+      <!-- Outer cyan halo -->
+      <circle r="28" fill="url(#astroHalo)"/>
+
+      <!-- Backpack outline -->
+      <rect x="-12" y="-6" width="24" height="13" rx="3" fill="#b8d0eb" stroke="#8ceaff" stroke-width="1.6"/>
+
+      <!-- Left & Right Legs -->
+      <rect x="-8" y="9" width="7.2" height="11" rx="2" fill="#eaf4ff" stroke="#8ceaff" stroke-width="1.8"/>
+      <rect x="-7.6" y="17.2" width="6.4" height="2.5" fill="#3b82f6"/>
+      <rect x="0.8" y="9" width="7.2" height="11" rx="2" fill="#eaf4ff" stroke="#8ceaff" stroke-width="1.8"/>
+      <rect x="1.2" y="17.2" width="6.4" height="2.5" fill="#3b82f6"/>
+
+      <!-- Left & Right Arms -->
+      <g transform="translate(-10.5,-5) rotate(14)">
+        <rect x="-3.2" y="-1" width="6.4" height="12.5" rx="2.2" fill="#f2f8ff" stroke="#8ceaff" stroke-width="1.8"/>
+        <rect x="-2.8" y="8.5" width="5.6" height="2" fill="#5ce1e6"/>
+      </g>
+      <g transform="translate(10.5,-5) rotate(-14)">
+        <rect x="-3.2" y="-1" width="6.4" height="12.5" rx="2.2" fill="#f2f8ff" stroke="#8ceaff" stroke-width="1.8"/>
+        <rect x="-2.8" y="8.5" width="5.6" height="2" fill="#5ce1e6"/>
+      </g>
+
+      <!-- Torso & chest panel -->
+      <rect x="-8.5" y="-6" width="17" height="15.5" rx="2.5" fill="#f4f9ff" stroke="#8ceaff" stroke-width="2"/>
+      <rect x="-4.5" y="-2.5" width="9" height="6.5" fill="#172554"/>
+      <rect x="-3.5" y="-1.5" width="3" height="2" fill="#5ce1e6"/>
+      <rect x="0.5" y="-1.5" width="3" height="2" fill="#f04b9f"/>
+      <rect x="-3.5" y="1.8" width="7" height="1.2" fill="#b8f7ff"/>
+
+      <!-- Helmet & Visor -->
+      <rect x="-8" y="-21" width="16" height="15.5" rx="5" fill="#ffffff" stroke="#8ceaff" stroke-width="2"/>
+      <rect x="-5.8" y="-17.5" width="11.6" height="8.8" rx="3" fill="#081c4a"/>
+      <rect x="-5.4" y="-17.1" width="10.8" height="8" rx="2.5" fill="url(#visorGrad)"/>
+      <rect x="-4.2" y="-16" width="2.4" height="2.2" fill="#e8ffff"/>
+      <rect x="-1.4" y="-16" width="1.4" height="1.2" fill="#5ce1e6"/>
+
+      <!-- Top Antenna -->
+      <rect x="-0.8" y="-23.5" width="1.6" height="2.5" fill="#5ce1e6"/>
+      <rect x="-1.2" y="-24.8" width="2.4" height="1.5" fill="#f04b9f"/>
+    </g>
+  </g>
+
+  <!-- 8. Crisp 32-Bit CRT Scanlines Overlay -->
+  <rect width="480" height="336" fill="url(#scanlines)" pointer-events="none"/>
+</svg>

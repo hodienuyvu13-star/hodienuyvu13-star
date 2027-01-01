@@ -88,19 +88,6 @@
     </g>
   </g>
 
-  <!-- Tumbling Blue Robloxian -->
-  <g>
-    <animateTransform attributeName="transform" type="translate" values="0,0; 0,-7; 0,0" dur="3.8s" repeatCount="indefinite"/>
-    <g transform="translate(442, 315) rotate(18)">
-      <rect x="-10" y="-38" width="20" height="20" rx="4" fill="#38bdf8" stroke="#bae6fd" stroke-width="1.5"/>
-      <rect x="-16" y="-16" width="32" height="32" rx="3" fill="#0284c7" stroke="#38bdf8" stroke-width="1.5"/>
-      <rect x="-32" y="-22" width="14" height="26" rx="3" transform="rotate(-35 -25 -9)" fill="#38bdf8"/>
-      <rect x="18" y="-12" width="14" height="26" rx="3" transform="rotate(42 25 1)" fill="#0ea5e9"/>
-      <rect x="-18" y="16" width="14" height="24" rx="3" transform="rotate(28 -11 28)" fill="#0284c7"/>
-      <rect x="4" y="16" width="14" height="24" rx="3" transform="rotate(-38 11 28)" fill="#38bdf8"/>
-    </g>
-  </g>
-
   <!-- Corner Clouds -->
   <path d="M0,305 Q65,335 115,375 Q175,380 230,415 Q265,425 300,425 Q245,438 190,422 Q130,395 75,392 Q35,365 0,360 Z" fill="#e879f9"/>
   <path d="M0,275 Q68,302 118,352 Q178,358 232,402 Q268,415 300,422 Q245,422 195,392 Q140,368 85,366 Q40,335 0,322 Z" fill="#67e8f9"/>

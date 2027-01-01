@@ -1,4 +1,4 @@
-![Mart Water Planet Banner](./images.jpg)
+![Mart Water Planet Banner](./mart-banner-1.svg)
 
 # Hi, I'm Mart 👋
 

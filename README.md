@@ -1,4 +1,5 @@
-![Mart Water Planet Banner](mart-banner-1.svg)
+
+<img src="./mart-banner-1.svg" alt="Animated space banner" width="100%">
 # Hi, I'm Alien
 
 ## About Me

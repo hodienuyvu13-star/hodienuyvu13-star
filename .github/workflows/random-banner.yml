@@ -15,18 +15,17 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
-      - name: Build 8-Bit Tweened Banner 2 & Flip 50/50 Coin
+      - name: Generate Pure-Image SVGs & Flip 50/50 Coin
         run: |
-          pip install pillow
-          python build_radiant_banner.py
+          python build_banners.py
           if [ $((RANDOM % 2)) -eq 0 ]; then
             cp mart-banner-1.svg active-banner.svg
-            echo "Rolled: Water Planet Mart (Banner 1)"
+            echo "Rolled: mart-banner-1.svg"
           else
             cp mart-banner-2.svg active-banner.svg
-            echo "Rolled: 8-Bit Radiant Mart (Banner 2)"
+            echo "Rolled: mart-banner-2.svg"
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@https://github.com"
-          git add mart-banner-2.svg active-banner.svg
+          git add mart-banner-1.svg mart-banner-2.svg active-banner.svg
           git diff --staged --quiet || (git commit -m "Roll 50/50 Mart banner" && git push)
